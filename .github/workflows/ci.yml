@@ -10,3 +10,5 @@ jobs:
       - run: cmake -S . -B build
       - run: cmake --build build
       - run: ctest --test-dir build --output-on-failure
+
+      - run: python3 -m unittest -v test_smoke
